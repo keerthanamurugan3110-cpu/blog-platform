@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://blog-platform-backend-iy4i.onrender.com/api";
 let token = localStorage.getItem("blogToken");
 
 function showMessage(elementId, message, success = true) {
